@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "ddaktem-link-hub-v1",
+  "channel": {
+    "name": "딱템",
+    "handle": "@ddaktem_kr",
+    "channelId": "UCS-8AJpSpBPN4Zarlgj0Itg",
+    "youtubeUrl": "https://www.youtube.com/@ddaktem_kr"
+  },
+  "hubUrl": "https://yonggunyoung.github.io/ddaktem/",
+  "ftcNotice": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "nextNumber": 4,
+  "updatedAt": "2026-12-22T00:05:00+09:00",
+  "items": [
+    {
+      "code": "01",
+      "number": 1,
+      "title": "코멧 홈 양면 극세사 차렵이불",
+      "subtitle": "슈퍼싱글 · 양면 부드러운 극세사 겨울 이불",
+      "url": "https://link.coupang.com/a/jBLzCtHfci",
+      "videoId": "nThfiQP3sbw",
+      "category": "침구·겨울",
+      "status": "active",
+      "addedAt": "2026-12-22T00:05:00+09:00"
+    },
+    {
+      "code": "02",
+      "number": 2,
+      "title": "카프 손난로 KF-HW1",
+      "subtitle": "양면 발열 · 보조배터리 겸용 손난로",
+      "url": "https://link.coupang.com/a/jyu3ByZSai",
+      "videoId": "yK2BVxr0qXs",
+      "category": "겨울·휴대",
+      "status": "active",
+      "addedAt": "2026-12-22T00:05:00+09:00"
+    },
+    {
+      "code": "03",
+      "number": 3,
+      "title": "한일의료기 탄소열선 전기요 M",
+      "subtitle": "HL-D205(25) M 100x180 · 탄소열선 전기요",
+      "url": "https://link.coupang.com/a/jyvhaOnqM0",
+      "videoId": "bkcxzUUBi-I",
+      "category": "난방·침구",
+      "status": "active",
+      "addedAt": "2026-12-22T00:05:00+09:00"
+    }
+  ]
+}

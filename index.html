@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>딱템 | 유튜브 쇼츠 제품 링크 모음</title>
+  <meta name="description" content="유튜브 @ddaktem_kr 쇼츠 영상 속 번호별 제품 링크 모음 페이지입니다." />
+  <meta name="robots" content="index,follow" />
+  <style>
+    :root {
+      --bg: #0f1115;
+      --surface: #171b22;
+      --surface-hover: #1f2530;
+      --border: rgba(255, 255, 255, 0.09);
+      --text: #f5f7fb;
+      --muted: #9aa4b5;
+      --accent: #ffb547;
+      --accent-ink: #1a1205;
+      --accent-soft: rgba(255, 181, 71, 0.14);
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", sans-serif; -webkit-font-smoothing: antialiased; }
+    body { min-height: 100vh; background-image: radial-gradient(circle at 50% -10%, rgba(255, 181, 71, 0.14), transparent 48%); }
+    .wrap { max-width: 520px; margin: 0 auto; padding: 28px 16px 48px; }
+    .hero { text-align: center; margin-bottom: 18px; }
+    .avatar { width: 64px; height: 64px; border-radius: 20px; margin: 0 auto 12px; display: grid; place-items: center; background: linear-gradient(135deg, #ffb547, #ff8a3d); color: #191207; font-weight: 900; font-size: 22px; letter-spacing: -0.03em; box-shadow: 0 10px 26px rgba(255, 165, 60, 0.25); }
+    h1 { margin: 0 0 6px; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
+    .handle { margin: 0; color: var(--muted); font-size: 13.5px; }
+    .handle a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    .ftc { margin: 16px 0 14px; padding: 11px 13px; border-radius: 12px; background: rgba(255, 255, 255, 0.04); border: 1px solid var(--border); color: #c7d0df; font-size: 12px; line-height: 1.5; text-align: center; }
+    .search-box { position: relative; margin-bottom: 16px; }
+    .search-box input { width: 100%; padding: 13px 16px; border-radius: 14px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 15px; outline: none; transition: border-color 0.15s ease; }
+    .search-box input:focus { border-color: var(--accent); }
+    .search-box input::placeholder { color: #7a8496; }
+    .list { display: flex; flex-direction: column; gap: 11px; }
+    .card { display: flex; align-items: center; gap: 13px; padding: 14px; border-radius: 16px; background: var(--surface); border: 1px solid var(--border); text-decoration: none; color: inherit; transition: transform 0.14s ease, background 0.14s ease, border-color 0.14s ease; }
+    .card:hover, .card:active { background: var(--surface-hover); border-color: rgba(255, 181, 71, 0.48); transform: translateY(-1px); }
+    .badge { flex: 0 0 48px; height: 48px; border-radius: 13px; display: grid; place-items: center; background: var(--accent); color: var(--accent-ink); font-size: 19px; font-weight: 900; letter-spacing: -0.02em; }
+    .info { flex: 1 1 auto; min-width: 0; }
+    .meta-row { display: flex; align-items: center; gap: 6px; margin-bottom: 4px; }
+    .cat { display: inline-block; padding: 2px 7px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: 11px; font-weight: 700; }
+    .num-label { color: var(--muted); font-size: 11.5px; font-weight: 600; }
+    .title { font-size: 15.5px; font-weight: 700; line-height: 1.35; color: var(--text); word-break: keep-all; }
+    .sub { margin-top: 3px; font-size: 12.5px; color: var(--muted); line-height: 1.35; word-break: keep-all; }
+    .cta { flex: 0 0 auto; padding: 7px 10px; border-radius: 10px; background: rgba(255, 255, 255, 0.06); color: #eef2f9; font-size: 12px; font-weight: 700; white-space: nowrap; }
+    .empty { display: none; text-align: center; padding: 28px 12px; color: var(--muted); font-size: 14px; }
+    .footer { margin-top: 26px; text-align: center; color: #717b8d; font-size: 11.5px; line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="avatar">딱템</div>
+      <h1>딱템 제품 링크 모음</h1>
+      <p class="handle">유튜브 <a href="https://www.youtube.com/@ddaktem_kr" target="_blank" rel="noopener noreferrer">@ddaktem_kr</a> 쇼츠 번호별 바로가기</p>
+    </header>
+
+    <div class="ftc">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br />가격과 재고는 쿠팡 실시간 판매 페이지 기준으로 변동될 수 있습니다.</div>
+
+    <div class="search-box">
+      <input id="q" type="search" inputmode="search" placeholder="번호(예: 01, 02, 03) 또는 상품명으로 검색" aria-label="번호 또는 상품명 검색" />
+    </div>
+
+    <section class="list" id="list">
+      <a class="card" href="https://link.coupang.com/a/jBLzCtHfci" target="_blank" rel="noopener noreferrer sponsored" data-search="01 01번 코멧 홈 양면 극세사 차렵이불 슈퍼싱글 · 양면 부드러운 극세사 겨울 이불 침구·겨울" data-code="01">
+        <div class="badge">01</div>
+        <div class="info">
+          <div class="meta-row"><span class="cat">침구·겨울</span><span class="num-label">01번 제품</span></div>
+          <div class="title">코멧 홈 양면 극세사 차렵이불</div>
+          <div class="sub">슈퍼싱글 · 양면 부드러운 극세사 겨울 이불</div>
+        </div>
+        <div class="cta" aria-hidden="true">보러가기 →</div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jyu3ByZSai" target="_blank" rel="noopener noreferrer sponsored" data-search="02 02번 카프 손난로 kf-hw1 양면 발열 · 보조배터리 겸용 손난로 겨울·휴대" data-code="02">
+        <div class="badge">02</div>
+        <div class="info">
+          <div class="meta-row"><span class="cat">겨울·휴대</span><span class="num-label">02번 제품</span></div>
+          <div class="title">카프 손난로 KF-HW1</div>
+          <div class="sub">양면 발열 · 보조배터리 겸용 손난로</div>
+        </div>
+        <div class="cta" aria-hidden="true">보러가기 →</div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jyvhaOnqM0" target="_blank" rel="noopener noreferrer sponsored" data-search="03 03번 한일의료기 탄소열선 전기요 m hl-d205(25) m 100x180 · 탄소열선 전기요 난방·침구" data-code="03">
+        <div class="badge">03</div>
+        <div class="info">
+          <div class="meta-row"><span class="cat">난방·침구</span><span class="num-label">03번 제품</span></div>
+          <div class="title">한일의료기 탄소열선 전기요 M</div>
+          <div class="sub">HL-D205(25) M 100x180 · 탄소열선 전기요</div>
+        </div>
+        <div class="cta" aria-hidden="true">보러가기 →</div>
+      </a>
+    </section>
+    <div class="empty" id="empty">일치하는 번호나 상품이 없습니다.</div>
+
+    <footer class="footer">
+      등록 제품 3개 · 최근 업데이트 2026-12-22<br />
+      품절·특가 종료 제품은 가격 및 재고 재확인 후 안내됩니다.
+    </footer>
+  </main>
+  <script>
+    (function () {
+      var input = document.getElementById('q');
+      var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+      var empty = document.getElementById('empty');
+      function filter() {
+        var term = (input.value || '').trim().toLowerCase();
+        var shown = 0;
+        cards.forEach(function (c) {
+          var hit = !term || (c.getAttribute('data-search') || '').indexOf(term) !== -1;
+          c.style.display = hit ? 'flex' : 'none';
+          if (hit) shown++;
+        });
+        empty.style.display = shown ? 'none' : 'block';
+      }
+      input.addEventListener('input', filter);
+      var params = new URLSearchParams(location.search);
+      var preset = params.get('n') || params.get('q');
+      if (preset) { input.value = preset; filter(); }
+    })();
+  </script>
+</body>
+</html>
