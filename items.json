@@ -9,7 +9,7 @@
   "hubUrl": "https://yonggunyoung.github.io/ddaktem/",
   "ftcNotice": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "nextNumber": 4,
-  "updatedAt": "2026-12-25T09:08:37.001+09:00",
+  "updatedAt": "2026-12-25T12:43:36.132+09:00",
   "items": [
     {
       "code": "01",
@@ -131,6 +131,17 @@
       "category": "차량·정리",
       "status": "active",
       "addedAt": "2026-12-25T09:06:04.658+09:00"
+    },
+    {
+      "code": "2066",
+      "number": 2066,
+      "title": "접이식 수납장",
+      "subtitle": "다만 팔만 원대라 자리 먼저 재야 할 듯해요",
+      "url": "https://link.coupang.com/a/jKW41uLNh6",
+      "videoId": null,
+      "category": "추천템",
+      "status": "active",
+      "addedAt": "2026-12-25T12:43:36.132+09:00"
     }
   ]
 }
