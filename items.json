@@ -9,7 +9,7 @@
   "hubUrl": "https://yonggunyoung.github.io/ddaktem/",
   "ftcNotice": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "nextNumber": 17,
-  "updatedAt": "2026-12-29T00:41:04.129+09:00",
+  "updatedAt": "2026-12-29T00:46:58.652+09:00",
   "items": [
     {
       "code": "01",
@@ -207,11 +207,11 @@
       "productId": "9788950843",
       "subId": "ddaktem_13",
       "image": "img/kr_13_9788950843.jpg",
-      "videoId": null,
+      "videoId": "1EhoCPp6q3I",
       "category": "욕실·청소",
       "featured": true,
       "status": "active",
-      "addedAt": "2026-12-29T00:41:04.129+09:00"
+      "addedAt": "2026-12-29T00:46:58.652+09:00"
     },
     {
       "code": "14",
@@ -226,7 +226,7 @@
       "category": "주방·조리",
       "featured": false,
       "status": "active",
-      "addedAt": "2026-12-29T00:41:04.129+09:00"
+      "addedAt": "2026-12-29T00:46:58.652+09:00"
     },
     {
       "code": "15",
@@ -241,7 +241,7 @@
       "category": "주방·요리",
       "featured": false,
       "status": "active",
-      "addedAt": "2026-12-29T00:41:04.129+09:00"
+      "addedAt": "2026-12-29T00:46:58.652+09:00"
     },
     {
       "code": "16",
@@ -256,7 +256,7 @@
       "category": "차량·생활",
       "featured": false,
       "status": "active",
-      "addedAt": "2026-12-29T00:41:04.129+09:00"
+      "addedAt": "2026-12-29T00:46:58.652+09:00"
     }
   ],
   "tiktok": {
