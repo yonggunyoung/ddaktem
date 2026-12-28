@@ -8,8 +8,8 @@
   },
   "hubUrl": "https://yonggunyoung.github.io/ddaktem/",
   "ftcNotice": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-  "nextNumber": 13,
-  "updatedAt": "2026-12-28T17:38:44.934+09:00",
+  "nextNumber": 17,
+  "updatedAt": "2026-12-29T00:41:04.129+09:00",
   "items": [
     {
       "code": "01",
@@ -197,6 +197,70 @@
       "category": "겨울·온열",
       "status": "active",
       "addedAt": "2026-12-28T15:56:47.255+09:00"
+    },
+    {
+      "code": "13",
+      "number": 13,
+      "title": "SOVI 무선 전동 청소솔 (각도·길이조절 7종 브러시)",
+      "subtitle": "서서 욕실 타일·구석 물때 청소 · 브러시 7종 + USB-C 충전 (사용 후 브러시 건조 권장)",
+      "url": "https://link.coupang.com/a/jQCeos8Z4K",
+      "productId": "9788950843",
+      "subId": "ddaktem_13",
+      "image": "img/kr_13_9788950843.jpg",
+      "videoId": null,
+      "category": "욕실·청소",
+      "featured": true,
+      "status": "active",
+      "addedAt": "2026-12-29T00:41:04.129+09:00"
+    },
+    {
+      "code": "14",
+      "number": 14,
+      "title": "엘투리버스 한컵다짐 무선 전동 미니 다지기 (350ml 강화유리)",
+      "subtitle": "버튼 3초 마늘·양파 다지기 · 냄새 덜 배는 유리용기 분리세척 (단단한 식재료는 소분 투입)",
+      "url": "https://link.coupang.com/a/jQDPAm9fBk",
+      "productId": "9650931382",
+      "subId": "ddaktem_14",
+      "image": "img/kr_14_9650931382.jpg",
+      "videoId": null,
+      "category": "주방·조리",
+      "featured": false,
+      "status": "active",
+      "addedAt": "2026-12-29T00:41:04.129+09:00"
+    },
+    {
+      "code": "15",
+      "number": 15,
+      "title": "존글로벌 투웨이 오일 스프레이 밀폐 유리병",
+      "subtitle": "미세 분사·붓기 2가지 모드 · 에어프라이어·팬 코팅 (점도 높은 오일은 붓기 모드 추천)",
+      "url": "https://link.coupang.com/a/jQDPSwq1u0",
+      "productId": "8304647845",
+      "subId": "ddaktem_15",
+      "image": "img/kr_15_8304647845.jpg",
+      "videoId": null,
+      "category": "주방·요리",
+      "featured": false,
+      "status": "active",
+      "addedAt": "2026-12-29T00:41:04.129+09:00"
+    },
+    {
+      "code": "16",
+      "number": 16,
+      "title": "2세대 ROMIN 무선 미니 핸디 청소기 (에어건 겸용)",
+      "subtitle": "차량 시트 틈새·키보드 먼지 흡입 · 물세척 필터 (본체 소형이라 대면적 바닥용 아님)",
+      "url": "https://link.coupang.com/a/jQDP9p8sA8",
+      "productId": "7580934094",
+      "subId": "ddaktem_16",
+      "image": "img/kr_16_7580934094.jpg",
+      "videoId": null,
+      "category": "차량·생활",
+      "featured": false,
+      "status": "active",
+      "addedAt": "2026-12-29T00:41:04.129+09:00"
     }
-  ]
+  ],
+  "tiktok": {
+    "handle": "@ddaktem85",
+    "url": "https://www.tiktok.com/@ddaktem85"
+  }
 }

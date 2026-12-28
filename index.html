@@ -3,68 +3,85 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>딱템 | 유튜브 쇼츠 제품 링크 모음</title>
-  <meta name="description" content="유튜브 @ddaktem_kr 쇼츠 영상 속 번호별 제품 링크 모음 페이지입니다." />
+  <title>딱템 | 쇼츠·틱톡 번호별 제품 링크 모음</title>
+  <meta name="description" content="유튜브 @ddaktem_kr · 틱톡 @ddaktem85 영상 속 번호별 쿠팡 제품 링크 모음 페이지입니다." />
   <meta name="robots" content="index,follow" />
   <style>
     :root {
-      --bg: #0f1115;
-      --surface: #171b22;
-      --surface-hover: #1f2530;
+      --bg: #0c0e13;
+      --surface: #151922;
+      --surface-hover: #1d2330;
       --border: rgba(255, 255, 255, 0.09);
       --text: #f5f7fb;
-      --muted: #9aa4b5;
+      --muted: #98a3b6;
       --accent: #ffb547;
       --accent-ink: #1a1205;
       --accent-soft: rgba(255, 181, 71, 0.14);
+      --hot: #ff6b57;
     }
     * { box-sizing: border-box; }
     html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", sans-serif; -webkit-font-smoothing: antialiased; }
-    body { min-height: 100vh; background-image: radial-gradient(circle at 50% -10%, rgba(255, 181, 71, 0.14), transparent 48%); }
-    .wrap { max-width: 520px; margin: 0 auto; padding: 28px 16px 48px; }
-    .hero { text-align: center; margin-bottom: 18px; }
-    .avatar { width: 64px; height: 64px; border-radius: 20px; margin: 0 auto 12px; display: grid; place-items: center; background: linear-gradient(135deg, #ffb547, #ff8a3d); color: #191207; font-weight: 900; font-size: 22px; letter-spacing: -0.03em; box-shadow: 0 10px 26px rgba(255, 165, 60, 0.25); }
+    body { min-height: 100vh; background-image: radial-gradient(circle at 50% -12%, rgba(255, 181, 71, 0.17), transparent 46%); }
+    .wrap { max-width: 540px; margin: 0 auto; padding: 22px 15px 52px; }
+    .topbar { display: flex; justify-content: flex-end; margin-bottom: 6px; }
+    .lang-pill { display: inline-flex; align-items: center; gap: 5px; padding: 5px 10px; border-radius: 999px; background: rgba(255,255,255,0.06); border: 1px solid var(--border); color: var(--muted); font-size: 11.5px; font-weight: 700; text-decoration: none; }
+    .lang-pill:hover { color: var(--text); border-color: rgba(255,255,255,0.22); }
+    .hero { text-align: center; margin-bottom: 16px; }
+    .avatar { width: 62px; height: 62px; border-radius: 19px; margin: 0 auto 10px; display: grid; place-items: center; background: linear-gradient(135deg, #ffb547, #ff8533); color: #191207; font-weight: 900; font-size: 21px; letter-spacing: -0.03em; box-shadow: 0 10px 26px rgba(255, 165, 60, 0.25); }
     h1 { margin: 0 0 6px; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
-    .handle { margin: 0; color: var(--muted); font-size: 13.5px; }
-    .handle a { color: var(--accent); text-decoration: none; font-weight: 600; }
-    .ftc { margin: 16px 0 14px; padding: 11px 13px; border-radius: 12px; background: rgba(255, 255, 255, 0.04); border: 1px solid var(--border); color: #c7d0df; font-size: 12px; line-height: 1.5; text-align: center; }
-    .search-box { position: relative; margin-bottom: 12px; }
+    .handle { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.5; }
+    .handle a { color: var(--accent); text-decoration: none; font-weight: 700; }
+    .ftc { margin: 14px 0 13px; padding: 10px 13px; border-radius: 12px; background: rgba(255, 255, 255, 0.04); border: 1px solid var(--border); color: #c7d0df; font-size: 11.8px; line-height: 1.5; text-align: center; }
+    .search-box { position: relative; margin-bottom: 11px; }
     .search-box input { width: 100%; padding: 13px 16px; border-radius: 14px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 15px; outline: none; transition: border-color 0.15s ease; }
     .search-box input:focus { border-color: var(--accent); }
     .search-box input::placeholder { color: #7a8496; }
-    .quick-bar { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
-    .chip { display: inline-flex; align-items: center; justify-content: center; padding: 7px 11px; border-radius: 999px; background: var(--surface); border: 1px solid rgba(255, 181, 71, 0.35); color: var(--accent); font-size: 12.5px; font-weight: 800; text-decoration: none; transition: background 0.14s ease, color 0.14s ease; }
+    .quick-bar { display: flex; flex-wrap: wrap; gap: 6.5px; margin-bottom: 14px; }
+    .chip { display: inline-flex; align-items: center; justify-content: center; padding: 6.5px 10.5px; border-radius: 999px; background: var(--surface); border: 1px solid rgba(255, 181, 71, 0.34); color: var(--accent); font-size: 12.5px; font-weight: 800; text-decoration: none; transition: background 0.14s ease, color 0.14s ease; }
+    .chip-hot { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
     .chip:hover, .chip:active { background: var(--accent); color: var(--accent-ink); }
     .list { display: flex; flex-direction: column; gap: 11px; }
-    .card { display: flex; align-items: center; gap: 13px; padding: 14px; border-radius: 16px; background: var(--surface); border: 1px solid var(--border); text-decoration: none; color: inherit; transition: transform 0.14s ease, background 0.14s ease, border-color 0.14s ease; }
-    .card:hover, .card:active { background: var(--surface-hover); border-color: rgba(255, 181, 71, 0.48); transform: translateY(-1px); }
-    .badge { flex: 0 0 48px; height: 48px; border-radius: 13px; display: grid; place-items: center; background: var(--accent); color: var(--accent-ink); font-size: 19px; font-weight: 900; letter-spacing: -0.02em; }
+    .card { display: flex; align-items: center; gap: 12px; padding: 12px; border-radius: 16px; background: var(--surface); border: 1px solid var(--border); text-decoration: none; color: inherit; transition: transform 0.14s ease, background 0.14s ease, border-color 0.14s ease; }
+    .card-featured { border-color: rgba(255, 181, 71, 0.55); background: linear-gradient(180deg, rgba(255,181,71,0.08), rgba(21,25,34,1) 55%); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28); }
+    .card:hover, .card:active { background: var(--surface-hover); border-color: rgba(255, 181, 71, 0.55); transform: translateY(-1px); }
+    .thumb-wrap { position: relative; flex: 0 0 68px; width: 68px; height: 68px; border-radius: 13px; overflow: hidden; background: #ffffff; border: 1px solid rgba(255,255,255,0.16); }
+    .thumb { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .thumb-num { position: absolute; top: 4px; left: 4px; padding: 2px 6px; border-radius: 6px; background: rgba(15,17,21,0.88); color: var(--accent); font-size: 11px; font-weight: 900; line-height: 1.1; }
+    .badge { flex: 0 0 54px; height: 54px; border-radius: 13px; display: grid; place-items: center; background: var(--accent); color: var(--accent-ink); font-size: 18px; font-weight: 900; letter-spacing: -0.02em; }
     .info { flex: 1 1 auto; min-width: 0; }
-    .meta-row { display: flex; align-items: center; gap: 6px; margin-bottom: 4px; }
+    .meta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-bottom: 4px; }
+    .hot-pill { display: inline-block; padding: 2px 6.5px; border-radius: 999px; background: rgba(255, 107, 87, 0.18); color: #ff8a7a; font-size: 10.5px; font-weight: 800; }
     .cat { display: inline-block; padding: 2px 7px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: 11px; font-weight: 700; }
     .num-label { color: var(--muted); font-size: 11.5px; font-weight: 600; }
-    .title { font-size: 15.5px; font-weight: 700; line-height: 1.35; color: var(--text); word-break: keep-all; }
-    .sub { margin-top: 3px; font-size: 12.5px; color: var(--muted); line-height: 1.35; word-break: keep-all; }
-    .cta { flex: 0 0 auto; padding: 8px 11px; border-radius: 10px; background: var(--accent); color: var(--accent-ink); font-size: 12px; font-weight: 800; white-space: nowrap; }
+    .title { font-size: 15px; font-weight: 800; line-height: 1.32; color: var(--text); word-break: keep-all; }
+    .sub { margin-top: 3px; font-size: 12px; color: var(--muted); line-height: 1.36; word-break: keep-all; }
+    .cta { flex: 0 0 auto; padding: 8px 10px; border-radius: 10px; background: var(--accent); color: var(--accent-ink); font-size: 12px; font-weight: 800; white-space: nowrap; }
     .empty { display: none; text-align: center; padding: 28px 12px; color: var(--muted); font-size: 14px; }
     .footer { margin-top: 26px; text-align: center; color: #717b8d; font-size: 11.5px; line-height: 1.6; }
   </style>
 </head>
 <body>
   <main class="wrap">
+    <div class="topbar">
+      <a class="lang-pill" href="en/">🇺🇸 US Amazon Finds →</a>
+    </div>
     <header class="hero">
       <div class="avatar">딱템</div>
-      <h1>딱템 제품 링크 모음</h1>
-      <p class="handle">유튜브 <a href="https://www.youtube.com/@ddaktem_kr" target="_blank" rel="noopener noreferrer">@ddaktem_kr</a> 쇼츠 번호별 바로가기</p>
+      <h1>딱템 번호별 제품 링크</h1>
+      <p class="handle">유튜브 <a href="https://www.youtube.com/@ddaktem_kr" target="_blank" rel="noopener noreferrer">@ddaktem_kr</a> · 틱톡 <a href="https://www.tiktok.com/@ddaktem85" target="_blank" rel="noopener noreferrer">@ddaktem85</a></p>
     </header>
 
     <div class="ftc">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br />가격과 재고는 쿠팡 실시간 판매 페이지 기준으로 변동될 수 있습니다.</div>
 
     <div class="search-box">
-      <input id="q" type="search" inputmode="search" placeholder="번호(예: 08, 07, 06) 또는 상품명으로 검색" aria-label="번호 또는 상품명 검색" />
+      <input id="q" type="search" inputmode="search" placeholder="번호(예: 13, 14, 15, 16) 또는 상품명으로 검색" aria-label="번호 또는 상품명 검색" />
     </div>
 
     <nav class="quick-bar" aria-label="번호별 바로가기">
+      <a class="chip chip-hot" href="https://link.coupang.com/a/jQCeos8Z4K" target="_blank" rel="noopener noreferrer sponsored" title="SOVI 무선 전동 청소솔 (각도·길이조절 7종 브러시)">🔥 13번</a>
+      <a class="chip" href="https://link.coupang.com/a/jQDP9p8sA8" target="_blank" rel="noopener noreferrer sponsored" title="2세대 ROMIN 무선 미니 핸디 청소기 (에어건 겸용)">16번</a>
+      <a class="chip" href="https://link.coupang.com/a/jQDPSwq1u0" target="_blank" rel="noopener noreferrer sponsored" title="존글로벌 투웨이 오일 스프레이 밀폐 유리병">15번</a>
+      <a class="chip" href="https://link.coupang.com/a/jQDPAm9fBk" target="_blank" rel="noopener noreferrer sponsored" title="엘투리버스 한컵다짐 무선 전동 미니 다지기 (350ml 강화유리)">14번</a>
       <a class="chip" href="https://link.coupang.com/a/jQpjo6cBHg" target="_blank" rel="noopener noreferrer sponsored" title="KLIFE 무선 USB 충전식 3단 발열 털슬리퍼 풋워머">12번</a>
       <a class="chip" href="https://link.coupang.com/a/jQpjojFcse" target="_blank" rel="noopener noreferrer sponsored" title="댕냥픽 스마트 터그 점핑볼 강아지 장난감">11번</a>
       <a class="chip" href="https://link.coupang.com/a/jQpjnEJrhI" target="_blank" rel="noopener noreferrer sponsored" title="강아지 방한 니트 귀덮개 이어후드">10번</a>
@@ -85,6 +102,42 @@
     </nav>
 
     <section class="list" id="list">
+      <a class="card card-featured" id="item-13" href="https://link.coupang.com/a/jQCeos8Z4K" target="_blank" rel="noopener noreferrer sponsored" data-search="13 13번 sovi 무선 전동 청소솔 (각도·길이조절 7종 브러시) 서서 욕실 타일·구석 물때 청소 · 브러시 7종 + usb-c 충전 (사용 후 브러시 건조 권장) 욕실·청소" data-code="13">
+        <div class="thumb-wrap"><img class="thumb" src="img/kr_13_9788950843.jpg" alt="SOVI 무선 전동 청소솔 (각도·길이조절 7종 브러시)" loading="lazy" /><span class="thumb-num">13</span></div>
+        <div class="info">
+          <div class="meta-row"><span class="hot-pill">최신 영상</span><span class="cat">욕실·청소</span><span class="num-label">13번 제품</span></div>
+          <div class="title">SOVI 무선 전동 청소솔 (각도·길이조절 7종 브러시)</div>
+          <div class="sub">서서 욕실 타일·구석 물때 청소 · 브러시 7종 + USB-C 충전 (사용 후 브러시 건조 권장)</div>
+        </div>
+        <div class="cta" aria-hidden="true">쿠팡 보기 →</div>
+      </a>
+      <a class="card" id="item-16" href="https://link.coupang.com/a/jQDP9p8sA8" target="_blank" rel="noopener noreferrer sponsored" data-search="16 16번 2세대 romin 무선 미니 핸디 청소기 (에어건 겸용) 차량 시트 틈새·키보드 먼지 흡입 · 물세척 필터 (본체 소형이라 대면적 바닥용 아님) 차량·생활" data-code="16">
+        <div class="thumb-wrap"><img class="thumb" src="img/kr_16_7580934094.jpg" alt="2세대 ROMIN 무선 미니 핸디 청소기 (에어건 겸용)" loading="lazy" /><span class="thumb-num">16</span></div>
+        <div class="info">
+          <div class="meta-row"><span class="cat">차량·생활</span><span class="num-label">16번 제품</span></div>
+          <div class="title">2세대 ROMIN 무선 미니 핸디 청소기 (에어건 겸용)</div>
+          <div class="sub">차량 시트 틈새·키보드 먼지 흡입 · 물세척 필터 (본체 소형이라 대면적 바닥용 아님)</div>
+        </div>
+        <div class="cta" aria-hidden="true">쿠팡 보기 →</div>
+      </a>
+      <a class="card" id="item-15" href="https://link.coupang.com/a/jQDPSwq1u0" target="_blank" rel="noopener noreferrer sponsored" data-search="15 15번 존글로벌 투웨이 오일 스프레이 밀폐 유리병 미세 분사·붓기 2가지 모드 · 에어프라이어·팬 코팅 (점도 높은 오일은 붓기 모드 추천) 주방·요리" data-code="15">
+        <div class="thumb-wrap"><img class="thumb" src="img/kr_15_8304647845.jpg" alt="존글로벌 투웨이 오일 스프레이 밀폐 유리병" loading="lazy" /><span class="thumb-num">15</span></div>
+        <div class="info">
+          <div class="meta-row"><span class="cat">주방·요리</span><span class="num-label">15번 제품</span></div>
+          <div class="title">존글로벌 투웨이 오일 스프레이 밀폐 유리병</div>
+          <div class="sub">미세 분사·붓기 2가지 모드 · 에어프라이어·팬 코팅 (점도 높은 오일은 붓기 모드 추천)</div>
+        </div>
+        <div class="cta" aria-hidden="true">쿠팡 보기 →</div>
+      </a>
+      <a class="card" id="item-14" href="https://link.coupang.com/a/jQDPAm9fBk" target="_blank" rel="noopener noreferrer sponsored" data-search="14 14번 엘투리버스 한컵다짐 무선 전동 미니 다지기 (350ml 강화유리) 버튼 3초 마늘·양파 다지기 · 냄새 덜 배는 유리용기 분리세척 (단단한 식재료는 소분 투입) 주방·조리" data-code="14">
+        <div class="thumb-wrap"><img class="thumb" src="img/kr_14_9650931382.jpg" alt="엘투리버스 한컵다짐 무선 전동 미니 다지기 (350ml 강화유리)" loading="lazy" /><span class="thumb-num">14</span></div>
+        <div class="info">
+          <div class="meta-row"><span class="cat">주방·조리</span><span class="num-label">14번 제품</span></div>
+          <div class="title">엘투리버스 한컵다짐 무선 전동 미니 다지기 (350ml 강화유리)</div>
+          <div class="sub">버튼 3초 마늘·양파 다지기 · 냄새 덜 배는 유리용기 분리세척 (단단한 식재료는 소분 투입)</div>
+        </div>
+        <div class="cta" aria-hidden="true">쿠팡 보기 →</div>
+      </a>
       <a class="card" id="item-12" href="https://link.coupang.com/a/jQpjo6cBHg" target="_blank" rel="noopener noreferrer sponsored" data-search="12 12번 klife 무선 usb 충전식 3단 발열 털슬리퍼 풋워머 선 없는 충전식 · 3단계 온도조절 · 털 안감 실내화 (발 치수 확인 · 저온화상 주의) 겨울·온열" data-code="12">
         <div class="badge">12</div>
         <div class="info">
@@ -242,8 +295,8 @@
     <div class="empty" id="empty">일치하는 번호나 상품이 없습니다.</div>
 
     <footer class="footer">
-      등록 제품 17개 · 최근 업데이트 2026-12-28<br />
-      품절·특가 종료 제품은 가격 및 재고 재확인 후 안내됩니다.
+      등록 제품 21개 · 최근 업데이트 2026-12-29<br />
+      품절·특가 종료 제품은 쿠팡 실시간 페이지 기준으로 확인됩니다.
     </footer>
   </main>
   <script>
