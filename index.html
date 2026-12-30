@@ -2,322 +2,421 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>딱템 | 쇼츠·틱톡 번호별 제품 링크 모음</title>
-  <meta name="description" content="유튜브 @ddaktem_kr · 틱톡 @ddaktem85 영상 속 번호별 쿠팡 제품 링크 모음 페이지입니다." />
-  <meta name="robots" content="index,follow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>딱템 · 영상 속 제품정보 링크 모음</title>
   <style>
-    :root {
-      --bg: #0c0e13;
-      --surface: #151922;
-      --surface-hover: #1d2330;
-      --border: rgba(255, 255, 255, 0.09);
-      --text: #f5f7fb;
-      --muted: #98a3b6;
-      --accent: #ffb547;
-      --accent-ink: #1a1205;
-      --accent-soft: rgba(255, 181, 71, 0.14);
-      --hot: #ff6b57;
-    }
-    * { box-sizing: border-box; }
-    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", sans-serif; -webkit-font-smoothing: antialiased; }
-    body { min-height: 100vh; background-image: radial-gradient(circle at 50% -12%, rgba(255, 181, 71, 0.17), transparent 46%); }
-    .wrap { max-width: 540px; margin: 0 auto; padding: 22px 15px 52px; }
-    .topbar { display: flex; justify-content: flex-end; margin-bottom: 6px; }
-    .lang-pill { display: inline-flex; align-items: center; gap: 5px; padding: 5px 10px; border-radius: 999px; background: rgba(255,255,255,0.06); border: 1px solid var(--border); color: var(--muted); font-size: 11.5px; font-weight: 700; text-decoration: none; }
-    .lang-pill:hover { color: var(--text); border-color: rgba(255,255,255,0.22); }
-    .hero { text-align: center; margin-bottom: 16px; }
-    .avatar { width: 62px; height: 62px; border-radius: 19px; margin: 0 auto 10px; display: grid; place-items: center; background: linear-gradient(135deg, #ffb547, #ff8533); color: #191207; font-weight: 900; font-size: 21px; letter-spacing: -0.03em; box-shadow: 0 10px 26px rgba(255, 165, 60, 0.25); }
-    h1 { margin: 0 0 6px; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
-    .handle { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.5; }
-    .handle a { color: var(--accent); text-decoration: none; font-weight: 700; }
-    .ftc { margin: 14px 0 13px; padding: 10px 13px; border-radius: 12px; background: rgba(255, 255, 255, 0.04); border: 1px solid var(--border); color: #c7d0df; font-size: 11.8px; line-height: 1.5; text-align: center; }
-    .search-box { position: relative; margin-bottom: 11px; }
-    .search-box input { width: 100%; padding: 13px 16px; border-radius: 14px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 15px; outline: none; transition: border-color 0.15s ease; }
-    .search-box input:focus { border-color: var(--accent); }
-    .search-box input::placeholder { color: #7a8496; }
-    .quick-bar { display: flex; flex-wrap: wrap; gap: 6.5px; margin-bottom: 14px; }
-    .chip { display: inline-flex; align-items: center; justify-content: center; padding: 6.5px 10.5px; border-radius: 999px; background: var(--surface); border: 1px solid rgba(255, 181, 71, 0.34); color: var(--accent); font-size: 12.5px; font-weight: 800; text-decoration: none; transition: background 0.14s ease, color 0.14s ease; }
-    .chip-hot { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
-    .chip:hover, .chip:active { background: var(--accent); color: var(--accent-ink); }
-    .list { display: flex; flex-direction: column; gap: 11px; }
-    .card { display: flex; align-items: center; gap: 12px; padding: 12px; border-radius: 16px; background: var(--surface); border: 1px solid var(--border); text-decoration: none; color: inherit; transition: transform 0.14s ease, background 0.14s ease, border-color 0.14s ease; }
-    .card-featured { border-color: rgba(255, 181, 71, 0.55); background: linear-gradient(180deg, rgba(255,181,71,0.08), rgba(21,25,34,1) 55%); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28); }
-    .card:hover, .card:active { background: var(--surface-hover); border-color: rgba(255, 181, 71, 0.55); transform: translateY(-1px); }
-    .thumb-wrap { position: relative; flex: 0 0 68px; width: 68px; height: 68px; border-radius: 13px; overflow: hidden; background: #ffffff; border: 1px solid rgba(255,255,255,0.16); }
-    .thumb { width: 100%; height: 100%; object-fit: contain; display: block; }
-    .thumb-num { position: absolute; top: 4px; left: 4px; padding: 2px 6px; border-radius: 6px; background: rgba(15,17,21,0.88); color: var(--accent); font-size: 11px; font-weight: 900; line-height: 1.1; }
-    .badge { flex: 0 0 54px; height: 54px; border-radius: 13px; display: grid; place-items: center; background: var(--accent); color: var(--accent-ink); font-size: 18px; font-weight: 900; letter-spacing: -0.02em; }
-    .info { flex: 1 1 auto; min-width: 0; }
-    .meta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-bottom: 4px; }
-    .hot-pill { display: inline-block; padding: 2px 6.5px; border-radius: 999px; background: rgba(255, 107, 87, 0.18); color: #ff8a7a; font-size: 10.5px; font-weight: 800; }
-    .cat { display: inline-block; padding: 2px 7px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: 11px; font-weight: 700; }
-    .num-label { color: var(--muted); font-size: 11.5px; font-weight: 600; }
-    .title { font-size: 15px; font-weight: 800; line-height: 1.32; color: var(--text); word-break: keep-all; }
-    .sub { margin-top: 3px; font-size: 12px; color: var(--muted); line-height: 1.36; word-break: keep-all; }
-    .cta { flex: 0 0 auto; padding: 8px 10px; border-radius: 10px; background: var(--accent); color: var(--accent-ink); font-size: 12px; font-weight: 800; white-space: nowrap; }
-    .empty { display: none; text-align: center; padding: 28px 12px; color: var(--muted); font-size: 14px; }
-    .footer { margin-top: 26px; text-align: center; color: #717b8d; font-size: 11.5px; line-height: 1.6; }
+    :root { --bg:#0d1117; --card:#161b22; --line:#293241; --text:#f0f6fc; --muted:#9fb0c7; --accent:#ff6b4a; --accent-ink:#fff; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,'Malgun Gothic','Segoe UI',sans-serif; padding:16px 12px 44px; }
+    .wrap { max-width:560px; margin:0 auto; }
+    .topbar { display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; font-size:12px; color:var(--muted); }
+    .lang-pill { color:#ffd166; text-decoration:none; border:1px solid #3c4657; padding:4px 10px; border-radius:999px; font-weight:700; }
+    .hero { text-align:center; margin-bottom:14px; }
+    .hero h1 { font-size:22px; font-weight:900; letter-spacing:-0.02em; }
+    .hero p { margin-top:4px; color:var(--muted); font-size:13px; }
+    .hero a { color:#79c0ff; text-decoration:none; }
+    .notice { background:#1c2330; border:1px solid var(--line); border-radius:12px; padding:10px 12px; font-size:12px; line-height:1.5; color:#c9d6e8; margin-bottom:12px; }
+    .search-box input { width:100%; padding:11px 14px; border-radius:12px; border:1px solid var(--line); background:#11161f; color:var(--text); font-size:14px; margin-bottom:10px; }
+    .quick-bar { display:flex; gap:6px; overflow-x:auto; padding-bottom:8px; margin-bottom:10px; }
+    .chip { flex:0 0 auto; padding:5px 10px; border-radius:999px; background:#1c2330; color:#d2dce8; text-decoration:none; font-size:12px; font-weight:700; border:1px solid var(--line); }
+    .chip.hot { background:rgba(255,107,74,0.2); color:#ff967d; border-color:var(--accent); }
+    .list { display:flex; flex-direction:column; gap:10px; }
+    .card { display:flex; gap:12px; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px; align-items:flex-start; }
+    .card.featured { border-color:var(--accent); box-shadow:0 0 0 1px rgba(255,107,74,0.35); }
+    .thumb { width:78px; height:78px; border-radius:10px; object-fit:cover; background:#232b38; flex:0 0 78px; }
+    .thumb.ph { display:flex; align-items:center; justify-content:center; font-weight:900; color:#ffd166; font-size:18px; }
+    .info { flex:1 1 auto; min-width:0; }
+    .meta-row { display:flex; flex-wrap:wrap; gap:5px; align-items:center; margin-bottom:4px; }
+    .num-pill { background:#ffd166; color:#111; font-size:11px; font-weight:900; padding:2px 7px; border-radius:999px; }
+    .hot-pill { background:rgba(255,107,74,0.22); color:#ff947a; font-size:10.5px; font-weight:800; padding:2px 7px; border-radius:999px; }
+    .cat { background:#232b38; color:#9fb0c7; font-size:11px; padding:2px 7px; border-radius:999px; }
+    .title { font-size:15px; font-weight:800; line-height:1.32; color:var(--text); }
+    .sub { margin-top:4px; font-size:12px; color:var(--muted); line-height:1.4; }
+    .actions { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:9px; }
+    .cta { display:inline-block; background:var(--accent); color:var(--accent-ink); text-decoration:none; font-size:12.5px; font-weight:800; padding:8px 12px; border-radius:10px; }
+    .vid-link { color:#79c0ff; text-decoration:none; font-size:12px; font-weight:700; }
+    .empty { display:none; text-align:center; padding:28px 12px; color:var(--muted); }
+    .footer { margin-top:24px; text-align:center; color:#778599; font-size:11.5px; line-height:1.6; }
   </style>
 </head>
 <body>
   <main class="wrap">
     <div class="topbar">
-      <a class="lang-pill" href="en/">EN · US Amazon Finds →</a>
+      <span>딱템 검증 링크 허브</span>
+      <a class="lang-pill" href="en/?src=kr_hub">EN · Global Finds →</a>
     </div>
     <header class="hero">
-      <div class="avatar">딱템</div>
-      <h1>딱템 번호별 제품 링크</h1>
-      <p class="handle">유튜브 <a href="https://www.youtube.com/@ddaktem_kr" target="_blank" rel="noopener noreferrer">@ddaktem_kr</a> · 틱톡 <a href="https://www.tiktok.com/@ddaktem85" target="_blank" rel="noopener noreferrer">@ddaktem85</a></p>
+      <h1>딱템 링크 모음</h1>
+      <p>YouTube <a href="https://www.youtube.com/@ddaktem_kr" target="_blank" rel="noopener noreferrer">@ddaktem_kr</a> · 영상 번호로 바로 찾으세요</p>
     </header>
-
-    <div class="ftc">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br />가격과 재고는 쿠팡 실시간 판매 페이지 기준으로 변동될 수 있습니다.</div>
-
+    <div class="notice"><strong>#광고 · 파트너스 안내:</strong> 이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 가격·재고는 쿠팡 실시간 페이지 기준으로 변동됩니다.</div>
     <div class="search-box">
-      <input id="q" type="search" inputmode="search" placeholder="번호(예: 13, 14, 15, 16) 또는 상품명으로 검색" aria-label="번호 또는 상품명 검색" />
+      <input id="q" type="search" inputmode="search" placeholder="번호(예: 14, 15) 또는 제품명 검색..." aria-label="제품 검색" />
     </div>
-
-    <nav class="quick-bar" aria-label="번호별 바로가기">
-      <a class="chip chip-hot" href="https://link.coupang.com/a/jQCeos8Z4K" target="_blank" rel="noopener noreferrer sponsored" title="SOVI 무선 전동 청소솔 (각도·길이조절 7종 브러시)">🔥 13번</a>
-      <a class="chip" href="https://link.coupang.com/a/jQDP9p8sA8" target="_blank" rel="noopener noreferrer sponsored" title="2세대 ROMIN 무선 미니 핸디 청소기 (에어건 겸용)">16번</a>
-      <a class="chip" href="https://link.coupang.com/a/jQDPSwq1u0" target="_blank" rel="noopener noreferrer sponsored" title="존글로벌 투웨이 오일 스프레이 밀폐 유리병">15번</a>
-      <a class="chip" href="https://link.coupang.com/a/jQDPAm9fBk" target="_blank" rel="noopener noreferrer sponsored" title="엘투리버스 한컵다짐 무선 전동 미니 다지기 (350ml 강화유리)">14번</a>
-      <a class="chip" href="https://link.coupang.com/a/jQpjo6cBHg" target="_blank" rel="noopener noreferrer sponsored" title="KLIFE 무선 USB 충전식 3단 발열 털슬리퍼 풋워머">12번</a>
-      <a class="chip" href="https://link.coupang.com/a/jQpjojFcse" target="_blank" rel="noopener noreferrer sponsored" title="댕냥픽 스마트 터그 점핑볼 강아지 장난감">11번</a>
-      <a class="chip" href="https://link.coupang.com/a/jQpjnEJrhI" target="_blank" rel="noopener noreferrer sponsored" title="강아지 방한 니트 귀덮개 이어후드">10번</a>
-      <a class="chip" href="https://link.coupang.com/a/jMD4BqaZu8" target="_blank" rel="noopener noreferrer sponsored" title="루베이 프리미엄 세면대 팝업 거름망 스텐 필터">09번</a>
-      <a class="chip" href="https://link.coupang.com/a/jLFjpeJGE0" target="_blank" rel="noopener noreferrer sponsored" title="Briturn 주방 멀티 흡착식 수세미 거치대">08번</a>
-      <a class="chip" href="https://link.coupang.com/a/jKYFT7SXlI" target="_blank" rel="noopener noreferrer sponsored" title="트렌픽 차량용 가죽 시트 틈새 수납함 컵홀더">07번</a>
-      <a class="chip" href="https://link.coupang.com/a/jJ0J9vQOvQ" target="_blank" rel="noopener noreferrer sponsored" title="여행용 4in1 올인원 디스펜서 소분 공병">06번</a>
-      <a class="chip" href="https://link.coupang.com/a/jIlJF88V1U" target="_blank" rel="noopener noreferrer sponsored" title="Shipshape 높이조절 2단 슬라이딩 싱크대 선반">05번</a>
-      <a class="chip" href="https://link.coupang.com/a/jHER3ZmOJ2" target="_blank" rel="noopener noreferrer sponsored" title="코멧 언더선반 확장형 수납정리대">04번</a>
-      <a class="chip" href="https://link.coupang.com/a/jyvhaOnqM0" target="_blank" rel="noopener noreferrer sponsored" title="한일의료기 탄소열선 전기요 M">03번</a>
-      <a class="chip" href="https://link.coupang.com/a/jyu3ByZSai" target="_blank" rel="noopener noreferrer sponsored" title="카프 손난로 KF-HW1">02번</a>
-      <a class="chip" href="https://link.coupang.com/a/jBLzCtHfci" target="_blank" rel="noopener noreferrer sponsored" title="코멧 홈 양면 극세사 차렵이불">01번</a>
-      <a class="chip" href="https://link.coupang.com/a/jKW41uLNh6" target="_blank" rel="noopener noreferrer sponsored" title="접이식 수납장">2066번</a>
-      <a class="chip" href="https://link.coupang.com/a/jEdR35il2q" target="_blank" rel="noopener noreferrer sponsored" title="자동차 트렁크 접이식 대용량 정리함">2058번</a>
-      <a class="chip" href="https://link.coupang.com/a/jBzz6NBBZI" target="_blank" rel="noopener noreferrer sponsored" title="미아존 SUS304 확장형 식기건조대">2056번</a>
-      <a class="chip" href="https://link.coupang.com/a/jBeMARPGyi" target="_blank" rel="noopener noreferrer sponsored" title="삼익가구 엘라 슬라이딩 9자 붙박이장">2053번</a>
-      <a class="chip" href="https://link.coupang.com/a/jBapjx4Yh2" target="_blank" rel="noopener noreferrer sponsored" title="접이식 다기능 확장 식탁 테이블">2052번</a>
-    </nav>
-
+    <nav class="quick-bar">      <a class="chip hot" href="#item-14">🔥 #14</a>
+      <a class="chip" href="#item-2066">#2066</a>
+      <a class="chip" href="#item-2058">#2058</a>
+      <a class="chip" href="#item-2056">#2056</a>
+      <a class="chip" href="#item-2053">#2053</a>
+      <a class="chip" href="#item-2052">#2052</a>
+      <a class="chip" href="#item-16">#16</a>
+      <a class="chip" href="#item-15">#15</a>
+      <a class="chip" href="#item-13">#13</a>
+      <a class="chip" href="#item-12">#12</a>
+      <a class="chip" href="#item-11">#11</a>
+      <a class="chip" href="#item-10">#10</a></nav>
     <section class="list" id="list">
-      <a class="card card-featured" id="item-13" href="https://link.coupang.com/a/jQCeos8Z4K" target="_blank" rel="noopener noreferrer sponsored" data-search="13 13번 sovi 무선 전동 청소솔 (각도·길이조절 7종 브러시) 서서 욕실 타일·구석 물때 청소 · 브러시 7종 + usb-c 충전 (사용 후 브러시 건조 권장) 욕실·청소" data-code="13">
-        <div class="thumb-wrap"><img class="thumb" src="img/kr_13_9788950843.jpg" alt="SOVI 무선 전동 청소솔 (각도·길이조절 7종 브러시)" loading="lazy" /><span class="thumb-num">13</span></div>
+      <article class="card featured" id="item-14" data-search="14 엘투리버스 한컵다짐 무선 전동 미니 다지기 (350ml 강화유리) 버튼 3초 마늘·양파 다지기 · 냄새 덜 배는 유리용기 분리세척 (단단한 식재료는 소분 투입) 주방·조리">
+        <img class="thumb" src="img/kr_14_9650931382.jpg" alt="엘투리버스 한컵다짐 무선 전동 미니 다지기 (350ml 강화유리)" loading="lazy" />
         <div class="info">
-          <div class="meta-row"><span class="hot-pill">최신 영상</span><span class="cat">욕실·청소</span><span class="num-label">13번 제품</span></div>
-          <div class="title">SOVI 무선 전동 청소솔 (각도·길이조절 7종 브러시)</div>
-          <div class="sub">서서 욕실 타일·구석 물때 청소 · 브러시 7종 + USB-C 충전 (사용 후 브러시 건조 권장)</div>
+          <div class="meta-row">
+            <span class="num-pill">14번</span>
+            <span class="hot-pill">방금 올라온 영상</span>
+            <span class="cat">주방·조리</span>
+          </div>
+          <h2 class="title">엘투리버스 한컵다짐 무선 전동 미니 다지기 (350ml 강화유리)</h2>
+          <p class="sub">버튼 3초 마늘·양파 다지기 · 냄새 덜 배는 유리용기 분리세척 (단단한 식재료는 소분 투입)</p>
+          <div class="actions">
+            <a class="cta" href="https://link.coupang.com/a/jQDPAm9fBk" target="_blank" rel="noopener noreferrer sponsored">제품정보 바로가기👈</a>
+            <a class="vid-link" href="https://www.youtube.com/shorts/TRvSeiLFoAo" target="_blank" rel="noopener noreferrer">▶ 쇼츠 다시보기</a>
+          </div>
         </div>
-        <div class="cta" aria-hidden="true">쿠팡 보기 →</div>
-      </a>
-      <a class="card" id="item-16" href="https://link.coupang.com/a/jQDP9p8sA8" target="_blank" rel="noopener noreferrer sponsored" data-search="16 16번 2세대 romin 무선 미니 핸디 청소기 (에어건 겸용) 차량 시트 틈새·키보드 먼지 흡입 · 물세척 필터 (본체 소형이라 대면적 바닥용 아님) 차량·생활" data-code="16">
-        <div class="thumb-wrap"><img class="thumb" src="img/kr_16_7580934094.jpg" alt="2세대 ROMIN 무선 미니 핸디 청소기 (에어건 겸용)" loading="lazy" /><span class="thumb-num">16</span></div>
+      </article>
+      <article class="card" id="item-2066" data-search="2066 접이식 수납장 공간 절약 폴딩 수납장 · 설치 전 가로·높이 공간 확인 수납·정리">
+        <div class="thumb ph">#2066</div>
         <div class="info">
-          <div class="meta-row"><span class="cat">차량·생활</span><span class="num-label">16번 제품</span></div>
-          <div class="title">2세대 ROMIN 무선 미니 핸디 청소기 (에어건 겸용)</div>
-          <div class="sub">차량 시트 틈새·키보드 먼지 흡입 · 물세척 필터 (본체 소형이라 대면적 바닥용 아님)</div>
+          <div class="meta-row">
+            <span class="num-pill">2066번</span>
+            
+            <span class="cat">수납·정리</span>
+          </div>
+          <h2 class="title">접이식 수납장</h2>
+          <p class="sub">공간 절약 폴딩 수납장 · 설치 전 가로·높이 공간 확인</p>
+          <div class="actions">
+            <a class="cta" href="https://link.coupang.com/a/jKW41uLNh6" target="_blank" rel="noopener noreferrer sponsored">제품정보 바로가기👈</a>
+            <a class="vid-link" href="https://www.youtube.com/shorts/5-T4DLdfA_s" target="_blank" rel="noopener noreferrer">▶ 쇼츠 다시보기</a>
+          </div>
         </div>
-        <div class="cta" aria-hidden="true">쿠팡 보기 →</div>
-      </a>
-      <a class="card" id="item-15" href="https://link.coupang.com/a/jQDPSwq1u0" target="_blank" rel="noopener noreferrer sponsored" data-search="15 15번 존글로벌 투웨이 오일 스프레이 밀폐 유리병 미세 분사·붓기 2가지 모드 · 에어프라이어·팬 코팅 (점도 높은 오일은 붓기 모드 추천) 주방·요리" data-code="15">
-        <div class="thumb-wrap"><img class="thumb" src="img/kr_15_8304647845.jpg" alt="존글로벌 투웨이 오일 스프레이 밀폐 유리병" loading="lazy" /><span class="thumb-num">15</span></div>
+      </article>
+      <article class="card" id="item-2058" data-search="2058 자동차 트렁크 접이식 대용량 정리함 분리형 폴딩 수납함 · 반사 안전 표시 부착 차량·정리">
+        <div class="thumb ph">#2058</div>
         <div class="info">
-          <div class="meta-row"><span class="cat">주방·요리</span><span class="num-label">15번 제품</span></div>
-          <div class="title">존글로벌 투웨이 오일 스프레이 밀폐 유리병</div>
-          <div class="sub">미세 분사·붓기 2가지 모드 · 에어프라이어·팬 코팅 (점도 높은 오일은 붓기 모드 추천)</div>
+          <div class="meta-row">
+            <span class="num-pill">2058번</span>
+            
+            <span class="cat">차량·정리</span>
+          </div>
+          <h2 class="title">자동차 트렁크 접이식 대용량 정리함</h2>
+          <p class="sub">분리형 폴딩 수납함 · 반사 안전 표시 부착</p>
+          <div class="actions">
+            <a class="cta" href="https://link.coupang.com/a/jEdR35il2q" target="_blank" rel="noopener noreferrer sponsored">제품정보 바로가기👈</a>
+            <a class="vid-link" href="https://www.youtube.com/shorts/8acHB-ZmSrw" target="_blank" rel="noopener noreferrer">▶ 쇼츠 다시보기</a>
+          </div>
         </div>
-        <div class="cta" aria-hidden="true">쿠팡 보기 →</div>
-      </a>
-      <a class="card" id="item-14" href="https://link.coupang.com/a/jQDPAm9fBk" target="_blank" rel="noopener noreferrer sponsored" data-search="14 14번 엘투리버스 한컵다짐 무선 전동 미니 다지기 (350ml 강화유리) 버튼 3초 마늘·양파 다지기 · 냄새 덜 배는 유리용기 분리세척 (단단한 식재료는 소분 투입) 주방·조리" data-code="14">
-        <div class="thumb-wrap"><img class="thumb" src="img/kr_14_9650931382.jpg" alt="엘투리버스 한컵다짐 무선 전동 미니 다지기 (350ml 강화유리)" loading="lazy" /><span class="thumb-num">14</span></div>
+      </article>
+      <article class="card" id="item-2056" data-search="2056 미아존 sus304 확장형 식기건조대 길이조절 1단 싱크대 · 수저통 물받이 포함 주방·수납">
+        <div class="thumb ph">#2056</div>
         <div class="info">
-          <div class="meta-row"><span class="cat">주방·조리</span><span class="num-label">14번 제품</span></div>
-          <div class="title">엘투리버스 한컵다짐 무선 전동 미니 다지기 (350ml 강화유리)</div>
-          <div class="sub">버튼 3초 마늘·양파 다지기 · 냄새 덜 배는 유리용기 분리세척 (단단한 식재료는 소분 투입)</div>
+          <div class="meta-row">
+            <span class="num-pill">2056번</span>
+            
+            <span class="cat">주방·수납</span>
+          </div>
+          <h2 class="title">미아존 SUS304 확장형 식기건조대</h2>
+          <p class="sub">길이조절 1단 싱크대 · 수저통 물받이 포함</p>
+          <div class="actions">
+            <a class="cta" href="https://link.coupang.com/a/jBzz6NBBZI" target="_blank" rel="noopener noreferrer sponsored">제품정보 바로가기👈</a>
+            <a class="vid-link" href="https://www.youtube.com/shorts/gAZ0fTXHO0Y" target="_blank" rel="noopener noreferrer">▶ 쇼츠 다시보기</a>
+          </div>
         </div>
-        <div class="cta" aria-hidden="true">쿠팡 보기 →</div>
-      </a>
-      <a class="card" id="item-12" href="https://link.coupang.com/a/jQpjo6cBHg" target="_blank" rel="noopener noreferrer sponsored" data-search="12 12번 klife 무선 usb 충전식 3단 발열 털슬리퍼 풋워머 선 없는 충전식 · 3단계 온도조절 · 털 안감 실내화 (발 치수 확인 · 저온화상 주의) 겨울·온열" data-code="12">
-        <div class="badge">12</div>
+      </article>
+      <article class="card" id="item-2053" data-search="2053 삼익가구 엘라 슬라이딩 9자 붙박이장 무광 솔리드 · 방문설치 슬라이딩 수납장 가구·수납">
+        <div class="thumb ph">#2053</div>
         <div class="info">
-          <div class="meta-row"><span class="cat">겨울·온열</span><span class="num-label">12번 제품</span></div>
-          <div class="title">KLIFE 무선 USB 충전식 3단 발열 털슬리퍼 풋워머</div>
-          <div class="sub">선 없는 충전식 · 3단계 온도조절 · 털 안감 실내화 (발 치수 확인 · 저온화상 주의)</div>
+          <div class="meta-row">
+            <span class="num-pill">2053번</span>
+            
+            <span class="cat">가구·수납</span>
+          </div>
+          <h2 class="title">삼익가구 엘라 슬라이딩 9자 붙박이장</h2>
+          <p class="sub">무광 솔리드 · 방문설치 슬라이딩 수납장</p>
+          <div class="actions">
+            <a class="cta" href="https://link.coupang.com/a/jBeMARPGyi" target="_blank" rel="noopener noreferrer sponsored">제품정보 바로가기👈</a>
+            <a class="vid-link" href="https://www.youtube.com/shorts/jmJN2yPzo68" target="_blank" rel="noopener noreferrer">▶ 쇼츠 다시보기</a>
+          </div>
         </div>
-        <div class="cta" aria-hidden="true">쿠팡 보기 →</div>
-      </a>
-      <a class="card" id="item-11" href="https://link.coupang.com/a/jQpjojFcse" target="_blank" rel="noopener noreferrer sponsored" data-search="11 11번 댕냥픽 스마트 터그 점핑볼 강아지 장난감 자동 구름·led 불빛 · 주황 로프 터그볼 · usb 충전 (매트 위 · 보호자 관찰 권장) 반려·장난감" data-code="11">
-        <div class="badge">11</div>
+      </article>
+      <article class="card" id="item-2052" data-search="2052 접이식 다기능 확장 식탁 테이블 4인용 공간절약 변신 · 접이식 수납 식탁 가구·변신">
+        <div class="thumb ph">#2052</div>
         <div class="info">
-          <div class="meta-row"><span class="cat">반려·장난감</span><span class="num-label">11번 제품</span></div>
-          <div class="title">댕냥픽 스마트 터그 점핑볼 강아지 장난감</div>
-          <div class="sub">자동 구름·LED 불빛 · 주황 로프 터그볼 · USB 충전 (매트 위 · 보호자 관찰 권장)</div>
+          <div class="meta-row">
+            <span class="num-pill">2052번</span>
+            
+            <span class="cat">가구·변신</span>
+          </div>
+          <h2 class="title">접이식 다기능 확장 식탁 테이블</h2>
+          <p class="sub">4인용 공간절약 변신 · 접이식 수납 식탁</p>
+          <div class="actions">
+            <a class="cta" href="https://link.coupang.com/a/jBapjx4Yh2" target="_blank" rel="noopener noreferrer sponsored">제품정보 바로가기👈</a>
+            <a class="vid-link" href="https://www.youtube.com/shorts/YRxt9QgfxC0" target="_blank" rel="noopener noreferrer">▶ 쇼츠 다시보기</a>
+          </div>
         </div>
-        <div class="cta" aria-hidden="true">쿠팡 보기 →</div>
-      </a>
-      <a class="card" id="item-10" href="https://link.coupang.com/a/jQpjnEJrhI" target="_blank" rel="noopener noreferrer sponsored" data-search="10 10번 강아지 방한 니트 귀덮개 이어후드 드라이기·청소기 시 귀 감싸기 · 겨울 산책 귀 방한 · 신축성 니트 (머리·목 둘레 확인) 반려·겨울" data-code="10">
-        <div class="badge">10</div>
+      </article>
+      <article class="card" id="item-16" data-search="16 2세대 romin 무선 미니 핸디 청소기 (에어건 겸용) 차량 시트 틈새·키보드 먼지 흡입 · 물세척 필터 (본체 소형이라 대면적 바닥용 아님) 차량·생활">
+        <img class="thumb" src="img/kr_16_7580934094.jpg" alt="2세대 ROMIN 무선 미니 핸디 청소기 (에어건 겸용)" loading="lazy" />
         <div class="info">
-          <div class="meta-row"><span class="cat">반려·겨울</span><span class="num-label">10번 제품</span></div>
-          <div class="title">강아지 방한 니트 귀덮개 이어후드</div>
-          <div class="sub">드라이기·청소기 시 귀 감싸기 · 겨울 산책 귀 방한 · 신축성 니트 (머리·목 둘레 확인)</div>
+          <div class="meta-row">
+            <span class="num-pill">16번</span>
+            
+            <span class="cat">차량·생활</span>
+          </div>
+          <h2 class="title">2세대 ROMIN 무선 미니 핸디 청소기 (에어건 겸용)</h2>
+          <p class="sub">차량 시트 틈새·키보드 먼지 흡입 · 물세척 필터 (본체 소형이라 대면적 바닥용 아님)</p>
+          <div class="actions">
+            <a class="cta" href="https://link.coupang.com/a/jQDP9p8sA8" target="_blank" rel="noopener noreferrer sponsored">제품정보 바로가기👈</a>
+            
+          </div>
         </div>
-        <div class="cta" aria-hidden="true">쿠팡 보기 →</div>
-      </a>
-      <a class="card" id="item-09" href="https://link.coupang.com/a/jMD4BqaZu8" target="_blank" rel="noopener noreferrer sponsored" data-search="09 09번 루베이 프리미엄 세면대 팝업 거름망 스텐 필터 기존 마개 빼고 1초 교체 · 분리형 스텐 거름망 (세면대 구멍 지름 확인) 욕실·수납" data-code="09">
-        <div class="badge">09</div>
+      </article>
+      <article class="card" id="item-15" data-search="15 존글로벌 투웨이 오일 스프레이 밀폐 유리병 미세 분사·붓기 2가지 모드 · 에어프라이어·팬 코팅 (점도 높은 오일은 붓기 모드 추천) 주방·요리">
+        <img class="thumb" src="img/kr_15_8304647845.jpg" alt="존글로벌 투웨이 오일 스프레이 밀폐 유리병" loading="lazy" />
         <div class="info">
-          <div class="meta-row"><span class="cat">욕실·수납</span><span class="num-label">09번 제품</span></div>
-          <div class="title">루베이 프리미엄 세면대 팝업 거름망 스텐 필터</div>
-          <div class="sub">기존 마개 빼고 1초 교체 · 분리형 스텐 거름망 (세면대 구멍 지름 확인)</div>
+          <div class="meta-row">
+            <span class="num-pill">15번</span>
+            
+            <span class="cat">주방·요리</span>
+          </div>
+          <h2 class="title">존글로벌 투웨이 오일 스프레이 밀폐 유리병</h2>
+          <p class="sub">미세 분사·붓기 2가지 모드 · 에어프라이어·팬 코팅 (점도 높은 오일은 붓기 모드 추천)</p>
+          <div class="actions">
+            <a class="cta" href="https://link.coupang.com/a/jQDPSwq1u0" target="_blank" rel="noopener noreferrer sponsored">제품정보 바로가기👈</a>
+            
+          </div>
         </div>
-        <div class="cta" aria-hidden="true">쿠팡 보기 →</div>
-      </a>
-      <a class="card" id="item-08" href="https://link.coupang.com/a/jLFjpeJGE0" target="_blank" rel="noopener noreferrer sponsored" data-search="08 08번 briturn 주방 멀티 흡착식 수세미 거치대 회전 흡착 고정 · 앞쪽 행주 걸이 · 바닥 물빠짐 구멍 (매끈한 벽면 확인) 주방·수납" data-code="08">
-        <div class="badge">08</div>
+      </article>
+      <article class="card" id="item-13" data-search="13 sovi 무선 전동 청소솔 (각도·길이조절 7종 브러시) 서서 욕실 타일·구석 물때 청소 · 브러시 7종 + usb-c 충전 (사용 후 브러시 건조 권장) 욕실·청소">
+        <img class="thumb" src="img/kr_13_9788950843.jpg" alt="SOVI 무선 전동 청소솔 (각도·길이조절 7종 브러시)" loading="lazy" />
         <div class="info">
-          <div class="meta-row"><span class="cat">주방·수납</span><span class="num-label">08번 제품</span></div>
-          <div class="title">Briturn 주방 멀티 흡착식 수세미 거치대</div>
-          <div class="sub">회전 흡착 고정 · 앞쪽 행주 걸이 · 바닥 물빠짐 구멍 (매끈한 벽면 확인)</div>
+          <div class="meta-row">
+            <span class="num-pill">13번</span>
+            
+            <span class="cat">욕실·청소</span>
+          </div>
+          <h2 class="title">SOVI 무선 전동 청소솔 (각도·길이조절 7종 브러시)</h2>
+          <p class="sub">서서 욕실 타일·구석 물때 청소 · 브러시 7종 + USB-C 충전 (사용 후 브러시 건조 권장)</p>
+          <div class="actions">
+            <a class="cta" href="https://link.coupang.com/a/jQCeos8Z4K" target="_blank" rel="noopener noreferrer sponsored">제품정보 바로가기👈</a>
+            <a class="vid-link" href="https://www.youtube.com/shorts/1EhoCPp6q3I" target="_blank" rel="noopener noreferrer">▶ 쇼츠 다시보기</a>
+          </div>
         </div>
-        <div class="cta" aria-hidden="true">쿠팡 보기 →</div>
-      </a>
-      <a class="card" id="item-07" href="https://link.coupang.com/a/jKYFT7SXlI" target="_blank" rel="noopener noreferrer sponsored" data-search="07 07번 트렌픽 차량용 가죽 시트 틈새 수납함 컵홀더 전차종 호환 · 충전선 홀 · 스마트폰·지갑·음료 틈새 수납 차량·정리" data-code="07">
-        <div class="badge">07</div>
+      </article>
+      <article class="card" id="item-12" data-search="12 klife 무선 usb 충전식 3단 발열 털슬리퍼 풋워머 선 없는 충전식 · 3단계 온도조절 · 털 안감 실내화 (발 치수 확인 · 저온화상 주의) 겨울·온열">
+        <div class="thumb ph">#12</div>
         <div class="info">
-          <div class="meta-row"><span class="cat">차량·정리</span><span class="num-label">07번 제품</span></div>
-          <div class="title">트렌픽 차량용 가죽 시트 틈새 수납함 컵홀더</div>
-          <div class="sub">전차종 호환 · 충전선 홀 · 스마트폰·지갑·음료 틈새 수납</div>
+          <div class="meta-row">
+            <span class="num-pill">12번</span>
+            
+            <span class="cat">겨울·온열</span>
+          </div>
+          <h2 class="title">KLIFE 무선 USB 충전식 3단 발열 털슬리퍼 풋워머</h2>
+          <p class="sub">선 없는 충전식 · 3단계 온도조절 · 털 안감 실내화 (발 치수 확인 · 저온화상 주의)</p>
+          <div class="actions">
+            <a class="cta" href="https://link.coupang.com/a/jQpjo6cBHg" target="_blank" rel="noopener noreferrer sponsored">제품정보 바로가기👈</a>
+            <a class="vid-link" href="https://www.youtube.com/shorts/_6DNuCV1Ex0" target="_blank" rel="noopener noreferrer">▶ 쇼츠 다시보기</a>
+          </div>
         </div>
-        <div class="cta" aria-hidden="true">쿠팡 보기 →</div>
-      </a>
-      <a class="card" id="item-06" href="https://link.coupang.com/a/jJ0J9vQOvQ" target="_blank" rel="noopener noreferrer sponsored" data-search="06 06번 여행용 4in1 올인원 디스펜서 소분 공병 샴푸·린스·바디워시·클렌징 4종을 한 통에 회전 펌핑 여행·생활" data-code="06">
-        <div class="badge">06</div>
+      </article>
+      <article class="card" id="item-11" data-search="11 댕냥픽 스마트 터그 점핑볼 강아지 장난감 자동 구름·led 불빛 · 주황 로프 터그볼 · usb 충전 (매트 위 · 보호자 관찰 권장) 반려·장난감">
+        <div class="thumb ph">#11</div>
         <div class="info">
-          <div class="meta-row"><span class="cat">여행·생활</span><span class="num-label">06번 제품</span></div>
-          <div class="title">여행용 4in1 올인원 디스펜서 소분 공병</div>
-          <div class="sub">샴푸·린스·바디워시·클렌징 4종을 한 통에 회전 펌핑</div>
+          <div class="meta-row">
+            <span class="num-pill">11번</span>
+            
+            <span class="cat">반려·장난감</span>
+          </div>
+          <h2 class="title">댕냥픽 스마트 터그 점핑볼 강아지 장난감</h2>
+          <p class="sub">자동 구름·LED 불빛 · 주황 로프 터그볼 · USB 충전 (매트 위 · 보호자 관찰 권장)</p>
+          <div class="actions">
+            <a class="cta" href="https://link.coupang.com/a/jQpjojFcse" target="_blank" rel="noopener noreferrer sponsored">제품정보 바로가기👈</a>
+            <a class="vid-link" href="https://www.youtube.com/shorts/KuEUK8SCKC0" target="_blank" rel="noopener noreferrer">▶ 쇼츠 다시보기</a>
+          </div>
         </div>
-        <div class="cta" aria-hidden="true">쿠팡 보기 →</div>
-      </a>
-      <a class="card" id="item-05" href="https://link.coupang.com/a/jIlJF88V1U" target="_blank" rel="noopener noreferrer sponsored" data-search="05 05번 shipshape 높이조절 2단 슬라이딩 싱크대 선반 배수관 회피 l자 구조 · 2단 높이조절 슬라이딩 선반 주방·수납" data-code="05">
-        <div class="badge">05</div>
+      </article>
+      <article class="card" id="item-10" data-search="10 강아지 방한 니트 귀덮개 이어후드 드라이기·청소기 시 귀 감싸기 · 겨울 산책 귀 방한 · 신축성 니트 (머리·목 둘레 확인) 반려·겨울">
+        <div class="thumb ph">#10</div>
         <div class="info">
-          <div class="meta-row"><span class="cat">주방·수납</span><span class="num-label">05번 제품</span></div>
-          <div class="title">Shipshape 높이조절 2단 슬라이딩 싱크대 선반</div>
-          <div class="sub">배수관 회피 L자 구조 · 2단 높이조절 슬라이딩 선반</div>
+          <div class="meta-row">
+            <span class="num-pill">10번</span>
+            
+            <span class="cat">반려·겨울</span>
+          </div>
+          <h2 class="title">강아지 방한 니트 귀덮개 이어후드</h2>
+          <p class="sub">드라이기·청소기 시 귀 감싸기 · 겨울 산책 귀 방한 · 신축성 니트 (머리·목 둘레 확인)</p>
+          <div class="actions">
+            <a class="cta" href="https://link.coupang.com/a/jQpjnEJrhI" target="_blank" rel="noopener noreferrer sponsored">제품정보 바로가기👈</a>
+            <a class="vid-link" href="https://www.youtube.com/shorts/V9fxknFjKMs" target="_blank" rel="noopener noreferrer">▶ 쇼츠 다시보기</a>
+          </div>
         </div>
-        <div class="cta" aria-hidden="true">쿠팡 보기 →</div>
-      </a>
-      <a class="card" id="item-04" href="https://link.coupang.com/a/jHER3ZmOJ2" target="_blank" rel="noopener noreferrer sponsored" data-search="04 04번 코멧 언더선반 확장형 수납정리대 주방 상부장 걸이식 · 폭 조절 확장형 언더선반 주방·수납" data-code="04">
-        <div class="badge">04</div>
+      </article>
+      <article class="card" id="item-09" data-search="09 루베이 프리미엄 세면대 팝업 거름망 스텐 필터 기존 마개 빼고 1초 교체 · 분리형 스텐 거름망 (세면대 구멍 지름 확인) 욕실·수납">
+        <div class="thumb ph">#09</div>
         <div class="info">
-          <div class="meta-row"><span class="cat">주방·수납</span><span class="num-label">04번 제품</span></div>
-          <div class="title">코멧 언더선반 확장형 수납정리대</div>
-          <div class="sub">주방 상부장 걸이식 · 폭 조절 확장형 언더선반</div>
+          <div class="meta-row">
+            <span class="num-pill">09번</span>
+            
+            <span class="cat">욕실·수납</span>
+          </div>
+          <h2 class="title">루베이 프리미엄 세면대 팝업 거름망 스텐 필터</h2>
+          <p class="sub">기존 마개 빼고 1초 교체 · 분리형 스텐 거름망 (세면대 구멍 지름 확인)</p>
+          <div class="actions">
+            <a class="cta" href="https://link.coupang.com/a/jMD4BqaZu8" target="_blank" rel="noopener noreferrer sponsored">제품정보 바로가기👈</a>
+            <a class="vid-link" href="https://www.youtube.com/shorts/9MrmL3xL7t8" target="_blank" rel="noopener noreferrer">▶ 쇼츠 다시보기</a>
+          </div>
         </div>
-        <div class="cta" aria-hidden="true">쿠팡 보기 →</div>
-      </a>
-      <a class="card" id="item-03" href="https://link.coupang.com/a/jyvhaOnqM0" target="_blank" rel="noopener noreferrer sponsored" data-search="03 03번 한일의료기 탄소열선 전기요 m hl-d205(25) m 100x180 · 탄소열선 전기요 난방·침구" data-code="03">
-        <div class="badge">03</div>
+      </article>
+      <article class="card" id="item-08" data-search="08 briturn 주방 멀티 흡착식 수세미 거치대 회전 흡착 고정 · 앞쪽 행주 걸이 · 바닥 물빠짐 구멍 (매끈한 벽면 확인) 주방·수납">
+        <div class="thumb ph">#08</div>
         <div class="info">
-          <div class="meta-row"><span class="cat">난방·침구</span><span class="num-label">03번 제품</span></div>
-          <div class="title">한일의료기 탄소열선 전기요 M</div>
-          <div class="sub">HL-D205(25) M 100x180 · 탄소열선 전기요</div>
+          <div class="meta-row">
+            <span class="num-pill">08번</span>
+            
+            <span class="cat">주방·수납</span>
+          </div>
+          <h2 class="title">Briturn 주방 멀티 흡착식 수세미 거치대</h2>
+          <p class="sub">회전 흡착 고정 · 앞쪽 행주 걸이 · 바닥 물빠짐 구멍 (매끈한 벽면 확인)</p>
+          <div class="actions">
+            <a class="cta" href="https://link.coupang.com/a/jLFjpeJGE0" target="_blank" rel="noopener noreferrer sponsored">제품정보 바로가기👈</a>
+            <a class="vid-link" href="https://www.youtube.com/shorts/iHhit3HolbY" target="_blank" rel="noopener noreferrer">▶ 쇼츠 다시보기</a>
+          </div>
         </div>
-        <div class="cta" aria-hidden="true">쿠팡 보기 →</div>
-      </a>
-      <a class="card" id="item-02" href="https://link.coupang.com/a/jyu3ByZSai" target="_blank" rel="noopener noreferrer sponsored" data-search="02 02번 카프 손난로 kf-hw1 양면 발열 · 보조배터리 겸용 손난로 겨울·휴대" data-code="02">
-        <div class="badge">02</div>
+      </article>
+      <article class="card" id="item-07" data-search="07 트렌픽 차량용 가죽 시트 틈새 수납함 컵홀더 전차종 호환 · 충전선 홀 · 스마트폰·지갑·음료 틈새 수납 차량·정리">
+        <div class="thumb ph">#07</div>
         <div class="info">
-          <div class="meta-row"><span class="cat">겨울·휴대</span><span class="num-label">02번 제품</span></div>
-          <div class="title">카프 손난로 KF-HW1</div>
-          <div class="sub">양면 발열 · 보조배터리 겸용 손난로</div>
+          <div class="meta-row">
+            <span class="num-pill">07번</span>
+            
+            <span class="cat">차량·정리</span>
+          </div>
+          <h2 class="title">트렌픽 차량용 가죽 시트 틈새 수납함 컵홀더</h2>
+          <p class="sub">전차종 호환 · 충전선 홀 · 스마트폰·지갑·음료 틈새 수납</p>
+          <div class="actions">
+            <a class="cta" href="https://link.coupang.com/a/jKYFT7SXlI" target="_blank" rel="noopener noreferrer sponsored">제품정보 바로가기👈</a>
+            <a class="vid-link" href="https://www.youtube.com/shorts/RD4YX8EwdAA" target="_blank" rel="noopener noreferrer">▶ 쇼츠 다시보기</a>
+          </div>
         </div>
-        <div class="cta" aria-hidden="true">쿠팡 보기 →</div>
-      </a>
-      <a class="card" id="item-01" href="https://link.coupang.com/a/jBLzCtHfci" target="_blank" rel="noopener noreferrer sponsored" data-search="01 01번 코멧 홈 양면 극세사 차렵이불 슈퍼싱글 · 양면 부드러운 극세사 겨울 이불 침구·겨울" data-code="01">
-        <div class="badge">01</div>
+      </article>
+      <article class="card" id="item-06" data-search="06 여행용 4in1 올인원 디스펜서 소분 공병 샴푸·린스·바디워시·클렌징 4종을 한 통에 회전 펌핑 여행·생활">
+        <div class="thumb ph">#06</div>
         <div class="info">
-          <div class="meta-row"><span class="cat">침구·겨울</span><span class="num-label">01번 제품</span></div>
-          <div class="title">코멧 홈 양면 극세사 차렵이불</div>
-          <div class="sub">슈퍼싱글 · 양면 부드러운 극세사 겨울 이불</div>
+          <div class="meta-row">
+            <span class="num-pill">06번</span>
+            
+            <span class="cat">여행·생활</span>
+          </div>
+          <h2 class="title">여행용 4in1 올인원 디스펜서 소분 공병</h2>
+          <p class="sub">샴푸·린스·바디워시·클렌징 4종을 한 통에 회전 펌핑</p>
+          <div class="actions">
+            <a class="cta" href="https://link.coupang.com/a/jJ0J9vQOvQ" target="_blank" rel="noopener noreferrer sponsored">제품정보 바로가기👈</a>
+            <a class="vid-link" href="https://www.youtube.com/shorts/2-jgHLKn6nY" target="_blank" rel="noopener noreferrer">▶ 쇼츠 다시보기</a>
+          </div>
         </div>
-        <div class="cta" aria-hidden="true">쿠팡 보기 →</div>
-      </a>
-      <a class="card" id="item-2066" href="https://link.coupang.com/a/jKW41uLNh6" target="_blank" rel="noopener noreferrer sponsored" data-search="2066 2066번 접이식 수납장 공간 절약 폴딩 수납장 · 설치 전 가로·높이 공간 확인 수납·정리" data-code="2066">
-        <div class="badge">2066</div>
+      </article>
+      <article class="card" id="item-05" data-search="05 shipshape 높이조절 2단 슬라이딩 싱크대 선반 배수관 회피 l자 구조 · 2단 높이조절 슬라이딩 선반 주방·수납">
+        <div class="thumb ph">#05</div>
         <div class="info">
-          <div class="meta-row"><span class="cat">수납·정리</span><span class="num-label">2066번 제품</span></div>
-          <div class="title">접이식 수납장</div>
-          <div class="sub">공간 절약 폴딩 수납장 · 설치 전 가로·높이 공간 확인</div>
+          <div class="meta-row">
+            <span class="num-pill">05번</span>
+            
+            <span class="cat">주방·수납</span>
+          </div>
+          <h2 class="title">Shipshape 높이조절 2단 슬라이딩 싱크대 선반</h2>
+          <p class="sub">배수관 회피 L자 구조 · 2단 높이조절 슬라이딩 선반</p>
+          <div class="actions">
+            <a class="cta" href="https://link.coupang.com/a/jIlJF88V1U" target="_blank" rel="noopener noreferrer sponsored">제품정보 바로가기👈</a>
+            <a class="vid-link" href="https://www.youtube.com/shorts/nPz1lsmUSFE" target="_blank" rel="noopener noreferrer">▶ 쇼츠 다시보기</a>
+          </div>
         </div>
-        <div class="cta" aria-hidden="true">쿠팡 보기 →</div>
-      </a>
-      <a class="card" id="item-2058" href="https://link.coupang.com/a/jEdR35il2q" target="_blank" rel="noopener noreferrer sponsored" data-search="2058 2058번 자동차 트렁크 접이식 대용량 정리함 분리형 폴딩 수납함 · 반사 안전 표시 부착 차량·정리" data-code="2058">
-        <div class="badge">2058</div>
+      </article>
+      <article class="card" id="item-04" data-search="04 코멧 언더선반 확장형 수납정리대 주방 상부장 걸이식 · 폭 조절 확장형 언더선반 주방·수납">
+        <div class="thumb ph">#04</div>
         <div class="info">
-          <div class="meta-row"><span class="cat">차량·정리</span><span class="num-label">2058번 제품</span></div>
-          <div class="title">자동차 트렁크 접이식 대용량 정리함</div>
-          <div class="sub">분리형 폴딩 수납함 · 반사 안전 표시 부착</div>
+          <div class="meta-row">
+            <span class="num-pill">04번</span>
+            
+            <span class="cat">주방·수납</span>
+          </div>
+          <h2 class="title">코멧 언더선반 확장형 수납정리대</h2>
+          <p class="sub">주방 상부장 걸이식 · 폭 조절 확장형 언더선반</p>
+          <div class="actions">
+            <a class="cta" href="https://link.coupang.com/a/jHER3ZmOJ2" target="_blank" rel="noopener noreferrer sponsored">제품정보 바로가기👈</a>
+            <a class="vid-link" href="https://www.youtube.com/shorts/F5WyEvRu3UA" target="_blank" rel="noopener noreferrer">▶ 쇼츠 다시보기</a>
+          </div>
         </div>
-        <div class="cta" aria-hidden="true">쿠팡 보기 →</div>
-      </a>
-      <a class="card" id="item-2056" href="https://link.coupang.com/a/jBzz6NBBZI" target="_blank" rel="noopener noreferrer sponsored" data-search="2056 2056번 미아존 sus304 확장형 식기건조대 길이조절 1단 싱크대 · 수저통 물받이 포함 주방·수납" data-code="2056">
-        <div class="badge">2056</div>
+      </article>
+      <article class="card" id="item-03" data-search="03 한일의료기 탄소열선 전기요 m hl-d205(25) m 100x180 · 탄소열선 전기요 난방·침구">
+        <div class="thumb ph">#03</div>
         <div class="info">
-          <div class="meta-row"><span class="cat">주방·수납</span><span class="num-label">2056번 제품</span></div>
-          <div class="title">미아존 SUS304 확장형 식기건조대</div>
-          <div class="sub">길이조절 1단 싱크대 · 수저통 물받이 포함</div>
+          <div class="meta-row">
+            <span class="num-pill">03번</span>
+            
+            <span class="cat">난방·침구</span>
+          </div>
+          <h2 class="title">한일의료기 탄소열선 전기요 M</h2>
+          <p class="sub">HL-D205(25) M 100x180 · 탄소열선 전기요</p>
+          <div class="actions">
+            <a class="cta" href="https://link.coupang.com/a/jyvhaOnqM0" target="_blank" rel="noopener noreferrer sponsored">제품정보 바로가기👈</a>
+            <a class="vid-link" href="https://www.youtube.com/shorts/bkcxzUUBi-I" target="_blank" rel="noopener noreferrer">▶ 쇼츠 다시보기</a>
+          </div>
         </div>
-        <div class="cta" aria-hidden="true">쿠팡 보기 →</div>
-      </a>
-      <a class="card" id="item-2053" href="https://link.coupang.com/a/jBeMARPGyi" target="_blank" rel="noopener noreferrer sponsored" data-search="2053 2053번 삼익가구 엘라 슬라이딩 9자 붙박이장 무광 솔리드 · 방문설치 슬라이딩 수납장 가구·수납" data-code="2053">
-        <div class="badge">2053</div>
+      </article>
+      <article class="card" id="item-02" data-search="02 카프 손난로 kf-hw1 양면 발열 · 보조배터리 겸용 손난로 겨울·휴대">
+        <div class="thumb ph">#02</div>
         <div class="info">
-          <div class="meta-row"><span class="cat">가구·수납</span><span class="num-label">2053번 제품</span></div>
-          <div class="title">삼익가구 엘라 슬라이딩 9자 붙박이장</div>
-          <div class="sub">무광 솔리드 · 방문설치 슬라이딩 수납장</div>
+          <div class="meta-row">
+            <span class="num-pill">02번</span>
+            
+            <span class="cat">겨울·휴대</span>
+          </div>
+          <h2 class="title">카프 손난로 KF-HW1</h2>
+          <p class="sub">양면 발열 · 보조배터리 겸용 손난로</p>
+          <div class="actions">
+            <a class="cta" href="https://link.coupang.com/a/jyu3ByZSai" target="_blank" rel="noopener noreferrer sponsored">제품정보 바로가기👈</a>
+            <a class="vid-link" href="https://www.youtube.com/shorts/yK2BVxr0qXs" target="_blank" rel="noopener noreferrer">▶ 쇼츠 다시보기</a>
+          </div>
         </div>
-        <div class="cta" aria-hidden="true">쿠팡 보기 →</div>
-      </a>
-      <a class="card" id="item-2052" href="https://link.coupang.com/a/jBapjx4Yh2" target="_blank" rel="noopener noreferrer sponsored" data-search="2052 2052번 접이식 다기능 확장 식탁 테이블 4인용 공간절약 변신 · 접이식 수납 식탁 가구·변신" data-code="2052">
-        <div class="badge">2052</div>
+      </article>
+      <article class="card" id="item-01" data-search="01 코멧 홈 양면 극세사 차렵이불 슈퍼싱글 · 양면 부드러운 극세사 겨울 이불 침구·겨울">
+        <div class="thumb ph">#01</div>
         <div class="info">
-          <div class="meta-row"><span class="cat">가구·변신</span><span class="num-label">2052번 제품</span></div>
-          <div class="title">접이식 다기능 확장 식탁 테이블</div>
-          <div class="sub">4인용 공간절약 변신 · 접이식 수납 식탁</div>
+          <div class="meta-row">
+            <span class="num-pill">01번</span>
+            
+            <span class="cat">침구·겨울</span>
+          </div>
+          <h2 class="title">코멧 홈 양면 극세사 차렵이불</h2>
+          <p class="sub">슈퍼싱글 · 양면 부드러운 극세사 겨울 이불</p>
+          <div class="actions">
+            <a class="cta" href="https://link.coupang.com/a/jBLzCtHfci" target="_blank" rel="noopener noreferrer sponsored">제품정보 바로가기👈</a>
+            <a class="vid-link" href="https://www.youtube.com/shorts/nThfiQP3sbw" target="_blank" rel="noopener noreferrer">▶ 쇼츠 다시보기</a>
+          </div>
         </div>
-        <div class="cta" aria-hidden="true">쿠팡 보기 →</div>
-      </a>
+      </article>
     </section>
-    <div class="empty" id="empty">일치하는 번호나 상품이 없습니다.</div>
-
-    <footer class="footer">
-      등록 제품 21개 · 최근 업데이트 2026-12-29<br />
-      품절·특가 종료 제품은 쿠팡 실시간 페이지 기준으로 확인됩니다.
-    </footer>
+    <div class="empty" id="empty">검색 결과가 없습니다. 영상 속 번호(예: 14)를 입력해 보세요.</div>
+    <footer class="footer">총 21종 검증 완료 · 업데이트 2026-12-30</footer>
   </main>
   <script>
-    (function () {
-      var input = document.getElementById('q');
-      var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
-      var empty = document.getElementById('empty');
-      function filter() {
-        var term = (input.value || '').trim().toLowerCase();
-        var shown = 0;
-        cards.forEach(function (c) {
-          var hit = !term || (c.getAttribute('data-search') || '').indexOf(term) !== -1;
-          c.style.display = hit ? 'flex' : 'none';
-          if (hit) shown++;
-        });
-        empty.style.display = shown ? 'none' : 'block';
+    (function(){
+      var input=document.getElementById('q'), cards=[].slice.call(document.querySelectorAll('.card')), empty=document.getElementById('empty');
+      function filter(){
+        var term=(input.value||'').trim().toLowerCase(), shown=0;
+        cards.forEach(function(c){ var hit=!term||(c.getAttribute('data-search')||'').indexOf(term)!==-1; c.style.display=hit?'flex':'none'; if(hit) shown++; });
+        empty.style.display=shown?'none':'block';
       }
       input.addEventListener('input', filter);
-      var params = new URLSearchParams(location.search);
-      var preset = params.get('n') || params.get('q');
-      if (preset) { input.value = preset; filter(); }
+      var p=new URLSearchParams(location.search), preset=p.get('n')||p.get('q');
+      if(preset){ input.value=preset; filter(); }
     })();
   </script>
 </body>

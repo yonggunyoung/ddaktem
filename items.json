@@ -9,7 +9,7 @@
   "hubUrl": "https://yonggunyoung.github.io/ddaktem/",
   "ftcNotice": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "nextNumber": 17,
-  "updatedAt": "2026-12-29T00:46:58.652+09:00",
+  "updatedAt": "2026-12-30T23:02:27.615+09:00",
   "items": [
     {
       "code": "01",
@@ -20,7 +20,8 @@
       "videoId": "nThfiQP3sbw",
       "category": "침구·겨울",
       "status": "active",
-      "addedAt": "2026-12-22T00:05:00+09:00"
+      "addedAt": "2026-12-22T00:05:00+09:00",
+      "featured": false
     },
     {
       "code": "02",
@@ -31,7 +32,8 @@
       "videoId": "yK2BVxr0qXs",
       "category": "겨울·휴대",
       "status": "active",
-      "addedAt": "2026-12-22T00:05:00+09:00"
+      "addedAt": "2026-12-22T00:05:00+09:00",
+      "featured": false
     },
     {
       "code": "03",
@@ -42,7 +44,8 @@
       "videoId": "bkcxzUUBi-I",
       "category": "난방·침구",
       "status": "active",
-      "addedAt": "2026-12-22T00:05:00+09:00"
+      "addedAt": "2026-12-22T00:05:00+09:00",
+      "featured": false
     },
     {
       "code": "04",
@@ -53,7 +56,8 @@
       "videoId": "F5WyEvRu3UA",
       "category": "주방·수납",
       "status": "active",
-      "addedAt": "2026-12-23T12:30:03.125+09:00"
+      "addedAt": "2026-12-23T12:30:03.125+09:00",
+      "featured": false
     },
     {
       "code": "2052",
@@ -64,7 +68,8 @@
       "videoId": "YRxt9QgfxC0",
       "category": "가구·변신",
       "status": "active",
-      "addedAt": "2026-12-23T12:30:03.129+09:00"
+      "addedAt": "2026-12-23T12:30:03.129+09:00",
+      "featured": false
     },
     {
       "code": "2053",
@@ -75,7 +80,8 @@
       "videoId": "jmJN2yPzo68",
       "category": "가구·수납",
       "status": "active",
-      "addedAt": "2026-12-23T12:30:03.131+09:00"
+      "addedAt": "2026-12-23T12:30:03.131+09:00",
+      "featured": false
     },
     {
       "code": "2056",
@@ -86,7 +92,8 @@
       "videoId": "gAZ0fTXHO0Y",
       "category": "주방·수납",
       "status": "active",
-      "addedAt": "2026-12-23T12:30:03.134+09:00"
+      "addedAt": "2026-12-23T12:30:03.134+09:00",
+      "featured": false
     },
     {
       "code": "2058",
@@ -97,7 +104,8 @@
       "videoId": "8acHB-ZmSrw",
       "category": "차량·정리",
       "status": "active",
-      "addedAt": "2026-12-23T12:30:03.137+09:00"
+      "addedAt": "2026-12-23T12:30:03.137+09:00",
+      "featured": false
     },
     {
       "code": "05",
@@ -108,7 +116,8 @@
       "videoId": "nPz1lsmUSFE",
       "category": "주방·수납",
       "status": "active",
-      "addedAt": "2026-12-23T19:09:13.269+09:00"
+      "addedAt": "2026-12-23T19:09:13.269+09:00",
+      "featured": false
     },
     {
       "code": "06",
@@ -119,7 +128,8 @@
       "videoId": "2-jgHLKn6nY",
       "category": "여행·생활",
       "status": "active",
-      "addedAt": "2026-12-24T19:07:23.802+09:00"
+      "addedAt": "2026-12-24T19:07:23.802+09:00",
+      "featured": false
     },
     {
       "code": "07",
@@ -130,7 +140,8 @@
       "videoId": "RD4YX8EwdAA",
       "category": "차량·정리",
       "status": "active",
-      "addedAt": "2026-12-25T09:06:04.658+09:00"
+      "addedAt": "2026-12-25T09:06:04.658+09:00",
+      "featured": false
     },
     {
       "code": "2066",
@@ -141,7 +152,8 @@
       "videoId": "5-T4DLdfA_s",
       "category": "수납·정리",
       "status": "active",
-      "addedAt": "2026-12-25T12:43:36.132+09:00"
+      "addedAt": "2026-12-25T12:43:36.132+09:00",
+      "featured": false
     },
     {
       "code": "08",
@@ -152,7 +164,8 @@
       "videoId": "iHhit3HolbY",
       "category": "주방·수납",
       "status": "active",
-      "addedAt": "2026-12-25T19:09:36.817+09:00"
+      "addedAt": "2026-12-25T19:09:36.817+09:00",
+      "featured": false
     },
     {
       "code": "09",
@@ -163,7 +176,8 @@
       "videoId": "9MrmL3xL7t8",
       "category": "욕실·수납",
       "status": "active",
-      "addedAt": "2026-12-26T09:15:12.937+09:00"
+      "addedAt": "2026-12-26T09:15:12.937+09:00",
+      "featured": false
     },
     {
       "code": "10",
@@ -174,7 +188,8 @@
       "videoId": "V9fxknFjKMs",
       "category": "반려·겨울",
       "status": "active",
-      "addedAt": "2026-12-28T15:56:47.251+09:00"
+      "addedAt": "2026-12-28T15:56:47.251+09:00",
+      "featured": false
     },
     {
       "code": "11",
@@ -185,7 +200,8 @@
       "videoId": "KuEUK8SCKC0",
       "category": "반려·장난감",
       "status": "active",
-      "addedAt": "2026-12-28T15:56:47.253+09:00"
+      "addedAt": "2026-12-28T15:56:47.253+09:00",
+      "featured": false
     },
     {
       "code": "12",
@@ -196,7 +212,8 @@
       "videoId": "_6DNuCV1Ex0",
       "category": "겨울·온열",
       "status": "active",
-      "addedAt": "2026-12-28T15:56:47.255+09:00"
+      "addedAt": "2026-12-28T15:56:47.255+09:00",
+      "featured": false
     },
     {
       "code": "13",
@@ -209,7 +226,7 @@
       "image": "img/kr_13_9788950843.jpg",
       "videoId": "1EhoCPp6q3I",
       "category": "욕실·청소",
-      "featured": true,
+      "featured": false,
       "status": "active",
       "addedAt": "2026-12-29T00:46:58.652+09:00"
     },
@@ -222,9 +239,9 @@
       "productId": "9650931382",
       "subId": "ddaktem_14",
       "image": "img/kr_14_9650931382.jpg",
-      "videoId": null,
+      "videoId": "TRvSeiLFoAo",
       "category": "주방·조리",
-      "featured": false,
+      "featured": true,
       "status": "active",
       "addedAt": "2026-12-29T00:46:58.652+09:00"
     },
