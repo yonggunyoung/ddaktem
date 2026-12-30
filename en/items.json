@@ -13,7 +13,7 @@
   "affiliateTag": "youyoui113-20",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. Prices and availability are subject to change on Amazon.",
   "nextNumber": 4,
-  "updatedAt": "2026-12-29T00:46:58.652+09:00",
+  "updatedAt": "2026-12-30T23:04:15.523+09:00",
   "items": [
     {
       "code": "01",
@@ -27,7 +27,7 @@
       "category": "CarTok · Tech",
       "image": "img/us_01_B0CJDTC6ZB.jpg",
       "amazonBaseUrl": "https://www.amazon.com/dp/B0CJDTC6ZB",
-      "featured": true,
+      "featured": false,
       "status": "active",
       "addedAt": "2026-12-29T00:46:58.652+09:00"
     },
@@ -43,9 +43,10 @@
       "category": "Kitchen · Meal Prep",
       "image": "img/us_02_B0764HS4SL.jpg",
       "amazonBaseUrl": "https://www.amazon.com/dp/B0764HS4SL",
-      "featured": false,
+      "featured": true,
       "status": "active",
-      "addedAt": "2026-12-29T00:46:58.652+09:00"
+      "addedAt": "2026-12-29T00:46:58.652+09:00",
+      "videoId": "eRGQtOMSGOc"
     },
     {
       "code": "03",
