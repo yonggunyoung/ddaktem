@@ -9,7 +9,7 @@
   "hubUrl": "https://yonggunyoung.github.io/ddaktem/",
   "ftcNotice": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "nextNumber": 17,
-  "updatedAt": "2026-12-30T23:02:27.615+09:00",
+  "updatedAt": "2026-12-31T19:04:53.274+09:00",
   "items": [
     {
       "code": "01",
@@ -241,7 +241,7 @@
       "image": "img/kr_14_9650931382.jpg",
       "videoId": "TRvSeiLFoAo",
       "category": "주방·조리",
-      "featured": true,
+      "featured": false,
       "status": "active",
       "addedAt": "2026-12-29T00:46:58.652+09:00"
     },
@@ -254,9 +254,9 @@
       "productId": "8304647845",
       "subId": "ddaktem_15",
       "image": "img/kr_15_8304647845.jpg",
-      "videoId": null,
+      "videoId": "trcujQrPxhw",
       "category": "주방·요리",
-      "featured": false,
+      "featured": true,
       "status": "active",
       "addedAt": "2026-12-29T00:46:58.652+09:00"
     },
