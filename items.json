@@ -9,7 +9,7 @@
   "hubUrl": "https://yonggunyoung.github.io/ddaktem/",
   "ftcNotice": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "nextNumber": 17,
-  "updatedAt": "2026-12-31T19:04:53.274+09:00",
+  "updatedAt": "2027-01-01T11:07:10.923+09:00",
   "items": [
     {
       "code": "01",
@@ -224,9 +224,9 @@
       "productId": "9788950843",
       "subId": "ddaktem_13",
       "image": "img/kr_13_9788950843.jpg",
-      "videoId": "1EhoCPp6q3I",
+      "videoId": "bBnLEGLV6Y0",
       "category": "욕실·청소",
-      "featured": false,
+      "featured": true,
       "status": "active",
       "addedAt": "2026-12-29T00:46:58.652+09:00"
     },
@@ -256,7 +256,7 @@
       "image": "img/kr_15_8304647845.jpg",
       "videoId": "trcujQrPxhw",
       "category": "주방·요리",
-      "featured": true,
+      "featured": false,
       "status": "active",
       "addedAt": "2026-12-29T00:46:58.652+09:00"
     },
